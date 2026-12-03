@@ -10,6 +10,7 @@ RUN apt-get update \
        ffmpeg \
        unzip \
        gcc \
+       libc6-dev \
        git \
        curl \
        procps \
